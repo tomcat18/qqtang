@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    { "item_id": 3767, "relative_path": "object/eye/eye123.img", "tight_frame": true },
+    { "item_id": 20046, "canonical_item_id": 20020 },
+    { "item_id": 25001, "canonical_item_id": 28001 },
+    { "item_id": 25002, "canonical_item_id": 28002 },
+    { "item_id": 25003, "canonical_item_id": 28003 },
+    { "item_id": 25036, "canonical_item_id": 28004 },
+    { "item_id": 25037, "canonical_item_id": 28005 },
+    { "item_id": 25038, "canonical_item_id": 28006 },
+    { "item_id": 25106, "canonical_item_id": 28007 },
+    { "item_id": 25114, "canonical_item_id": 28008 },
+    { "item_id": 25071, "canonical_item_id": 28009 },
+    { "item_id": 25072, "canonical_item_id": 28010 },
+    { "item_id": 25073, "canonical_item_id": 28011 },
+    { "item_id": 25079, "canonical_item_id": 28012 },
+    { "item_id": 25096, "canonical_item_id": 28013 }
+  ]
+}
